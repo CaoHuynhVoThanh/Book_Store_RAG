@@ -1,0 +1,19 @@
+embedding_model:
+  provider: huggingface
+  model_name: all-MiniLM-L6-v2
+  dimension: 384
+
+vector_store:
+  type: qdrant
+  host: localhost
+  port: 6333
+  collection_name: books
+
+retriever:
+  top_k: 5
+  score_threshold: 0.3
+
+llm:
+  provider: openai
+  model: gpt-4o-mini
+  temperature: 0.2
