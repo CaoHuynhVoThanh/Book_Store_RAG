@@ -23,7 +23,7 @@ def load_config(path="config/config.yaml"):
 retriever = Retriever(config=load_config())
 
 gemini_client = GeminiClient()
-query = "Tôi muốn tìm sách về chủ đề phát triển bản thân, đặc biệt là những cuốn sách giúp tôi cải thiện kỹ năng giao tiếp và quản lý thời gian. Bạn có thể gợi ý cho tôi không?"
+query = "Gợi ý một vài cuốn sách hành trình về phương Đông"
 response = gemini_client.generate(QUERY_EXTRACTION_PROMPT.format(query=query))
 match = re.search(r"\{.*\}", response, re.DOTALL)
 if match:
@@ -36,12 +36,16 @@ results = retriever.retrieve(query_data["search_query"], top_k=query_data["top_k
 
 for r in results:
     print("score:", r.score)
-    print("title:", r.payload["title"])
-    print("summary:", r.payload["summary"])
+    print("title:", r.payload.get("title", "N/A"))
+    print("author:", r.payload.get("author", "N/A"))
+    print("summary:", r.payload.get("summary", "N/A"))
     print()
     
 results_text = gemini_client.generate(RECOMMEND_BOOK_PROMPT.format(
-    context="\n".join([f"- {r.payload['title']}: {r.payload['summary']}" for r in results]),
+    context="\n".join([
+    f"- Tiêu đề: {r.payload.get('title', 'N/A')}\n  Tác giả: {r.payload.get('author', 'N/A')}\n  Tóm tắt: {r.payload.get('summary', 'N/A')}"
+    for r in results
+]),
     query=query,
     k=query_data["top_k"]
 )) 

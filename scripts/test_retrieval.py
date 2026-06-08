@@ -18,6 +18,7 @@ results = retriever.retrieve(query)
 
 for r in results:
     print("score:", r.score)
-    print("title:", r.payload["title"])
-    print("summary:", r.payload["summary"])
+    print("title:", r.payload.get("title", "N/A"))
+    print("author:", r.payload.get("author", "N/A"))
+    print("summary:", r.payload.get("summary", "N/A"))
     print()
