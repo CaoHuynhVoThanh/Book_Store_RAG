@@ -1,18 +1,17 @@
 from rag.embedder import Embedder
 from rag.vector_store import VectorStore
 from qdrant_client.models import PointStruct
-
+import yaml
 
 class Indexer:
-
-    def __init__(self):
-        self.embedder = Embedder()
-        self.vector_store = VectorStore()
+    def __init__(self, config):
+        self.embedder = Embedder(config)
+        self.vector_store = VectorStore(config)
 
     def index_documents(self, documents):
 
         # lấy text để embed
-        texts = [doc["text"] for doc in documents]
+        texts = [doc["title"] + ". " + doc["summary"] for doc in documents]
 
         vectors = self.embedder.embed_text(texts)
 
@@ -23,16 +22,14 @@ class Indexer:
             payload = {
                 "title": doc["title"],
                 "author": doc["author"],
-                "chapter": doc["chapter"],
-                "text": doc["text"],
-                "genre": doc["metadata"]["genre"],
-                "year": doc["metadata"]["year"]
+                "genre": doc["genre"],
+                "summary": doc["summary"]
             }
 
             points.append(
                 PointStruct(
                     id=doc["id"],
-                    vector=vectors[i],
+                    vector={"text_dense": vectors[i]},
                     payload=payload
                 )
             )

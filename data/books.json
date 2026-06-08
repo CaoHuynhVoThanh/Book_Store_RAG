@@ -1,332 +1,212 @@
 [
-    {
-        "id": 1,
-        "title": "Alice's Adventures in Wonderland",
-        "author": "Lewis Carroll",
-        "chapter": 1,
-        "text": "Alice was beginning to get very tired of sitting by her sister on the bank and of having nothing to do.",
-        "metadata": {
-            "genre": "fantasy",
-            "year": 1865
-        }
-    },
-    {
-        "id": 2,
-        "title": "Alice's Adventures in Wonderland",
-        "author": "Lewis Carroll",
-        "chapter": 1,
-        "text": "Suddenly a White Rabbit with pink eyes ran close by her and hurried away while checking a watch from its pocket.",
-        "metadata": {
-            "genre": "fantasy",
-            "year": 1865
-        }
-    },
-    {
-        "id": 3,
-        "title": "Alice's Adventures in Wonderland",
-        "author": "Lewis Carroll",
-        "chapter": 1,
-        "text": "Alice followed the rabbit across the field and saw it disappear down a large rabbit hole.",
-        "metadata": {
-            "genre": "fantasy",
-            "year": 1865
-        }
-    },
-    {
-        "id": 4,
-        "title": "Alice's Adventures in Wonderland",
-        "author": "Lewis Carroll",
-        "chapter": 2,
-        "text": "Alice fell down the rabbit hole and wondered how many miles she had fallen.",
-        "metadata": {
-            "genre": "fantasy",
-            "year": 1865
-        }
-    },
-    {
-        "id": 5,
-        "title": "Alice's Adventures in Wonderland",
-        "author": "Lewis Carroll",
-        "chapter": 2,
-        "text": "The hall was lined with doors but all of them were locked, leaving Alice confused.",
-        "metadata": {
-            "genre": "fantasy",
-            "year": 1865
-        }
-    },
-    {
-        "id": 6,
-        "title": "Alice's Adventures in Wonderland",
-        "author": "Lewis Carroll",
-        "chapter": 2,
-        "text": "On a glass table Alice found a tiny golden key that might open one of the doors.",
-        "metadata": {
-            "genre": "fantasy",
-            "year": 1865
-        }
-    },
-    {
-        "id": 7,
-        "title": "Alice's Adventures in Wonderland",
-        "author": "Lewis Carroll",
-        "chapter": 3,
-        "text": "Alice met several strange creatures including a mouse while trying to dry herself after swimming in a pool of tears.",
-        "metadata": {
-            "genre": "fantasy",
-            "year": 1865
-        }
-    },
-    {
-        "id": 8,
-        "title": "Alice's Adventures in Wonderland",
-        "author": "Lewis Carroll",
-        "chapter": 3,
-        "text": "The animals gathered together and discussed the best way to get dry.",
-        "metadata": {
-            "genre": "fantasy",
-            "year": 1865
-        }
-    },
-    {
-        "id": 9,
-        "title": "Alice's Adventures in Wonderland",
-        "author": "Lewis Carroll",
-        "chapter": 4,
-        "text": "The White Rabbit returned looking for his gloves and fan, mistaking Alice for his servant.",
-        "metadata": {
-            "genre": "fantasy",
-            "year": 1865
-        }
-    },
-    {
-        "id": 10,
-        "title": "Alice's Adventures in Wonderland",
-        "author": "Lewis Carroll",
-        "chapter": 4,
-        "text": "Alice grew suddenly enormous after drinking from a mysterious bottle.",
-        "metadata": {
-            "genre": "fantasy",
-            "year": 1865
-        }
-    },
-    {
-        "id": 11,
-        "title": "Alice's Adventures in Wonderland",
-        "author": "Lewis Carroll",
-        "chapter": 5,
-        "text": "Alice encountered the Caterpillar sitting on a mushroom and smoking a hookah.",
-        "metadata": {
-            "genre": "fantasy",
-            "year": 1865
-        }
-    },
-    {
-        "id": 12,
-        "title": "Alice's Adventures in Wonderland",
-        "author": "Lewis Carroll",
-        "chapter": 5,
-        "text": "The Caterpillar asked Alice a puzzling question about who she really was.",
-        "metadata": {
-            "genre": "fantasy",
-            "year": 1865
-        }
-    },
-    {
-        "id": 13,
-        "title": "Alice's Adventures in Wonderland",
-        "author": "Lewis Carroll",
-        "chapter": 6,
-        "text": "Alice arrived at a house belonging to the Duchess where chaos filled the kitchen.",
-        "metadata": {
-            "genre": "fantasy",
-            "year": 1865
-        }
-    },
-    {
-        "id": 14,
-        "title": "Alice's Adventures in Wonderland",
-        "author": "Lewis Carroll",
-        "chapter": 6,
-        "text": "The Cheshire Cat appeared and vanished slowly while smiling mysteriously.",
-        "metadata": {
-            "genre": "fantasy",
-            "year": 1865
-        }
-    },
-    {
-        "id": 15,
-        "title": "Alice's Adventures in Wonderland",
-        "author": "Lewis Carroll",
-        "chapter": 7,
-        "text": "Alice joined the Mad Hatter and the March Hare at a strange tea party.",
-        "metadata": {
-            "genre": "fantasy",
-            "year": 1865
-        }
-    },
-    {
-        "id": 16,
-        "title": "Alice's Adventures in Wonderland",
-        "author": "Lewis Carroll",
-        "chapter": 7,
-        "text": "The tea party conversation was filled with riddles and nonsense.",
-        "metadata": {
-            "genre": "fantasy",
-            "year": 1865
-        }
-    },
-    {
-        "id": 17,
-        "title": "Alice's Adventures in Wonderland",
-        "author": "Lewis Carroll",
-        "chapter": 8,
-        "text": "Alice entered the Queen's garden where playing cards were painting white roses red.",
-        "metadata": {
-            "genre": "fantasy",
-            "year": 1865
-        }
-    },
-    {
-        "id": 18,
-        "title": "Alice's Adventures in Wonderland",
-        "author": "Lewis Carroll",
-        "chapter": 8,
-        "text": "The Queen of Hearts shouted orders and threatened to cut off everyone's head.",
-        "metadata": {
-            "genre": "fantasy",
-            "year": 1865
-        }
-    },
-    {
-        "id": 19,
-        "title": "Alice's Adventures in Wonderland",
-        "author": "Lewis Carroll",
-        "chapter": 9,
-        "text": "Alice listened to the Mock Turtle telling a strange and sad story.",
-        "metadata": {
-            "genre": "fantasy",
-            "year": 1865
-        }
-    },
-    {
-        "id": 20,
-        "title": "Alice's Adventures in Wonderland",
-        "author": "Lewis Carroll",
-        "chapter": 10,
-        "text": "The trial of the Knave of Hearts began with many absurd witnesses.",
-        "metadata": {
-            "genre": "fantasy",
-            "year": 1865
-        }
-    },
-    {
-        "id": 21,
-        "title": "The Adventures of Sherlock Holmes",
-        "author": "Arthur Conan Doyle",
-        "chapter": 1,
-        "text": "To Sherlock Holmes she is always the woman. I have seldom heard him mention her under any other name.",
-        "metadata": {
-            "genre": "detective",
-            "year": 1892
-        }
-    },
-    {
-        "id": 22,
-        "title": "The Adventures of Sherlock Holmes",
-        "author": "Arthur Conan Doyle",
-        "chapter": 1,
-        "text": "Holmes was seated at the breakfast table, reading a letter with great interest while the morning light streamed through the window.",
-        "metadata": {
-            "genre": "detective",
-            "year": 1892
-        }
-    },
-    {
-        "id": 23,
-        "title": "The Adventures of Sherlock Holmes",
-        "author": "Arthur Conan Doyle",
-        "chapter": 2,
-        "text": "A visitor had arrived early that morning, a tall man with a worried expression and a nervous manner.",
-        "metadata": {
-            "genre": "detective",
-            "year": 1892
-        }
-    },
-    {
-        "id": 24,
-        "title": "The Adventures of Sherlock Holmes",
-        "author": "Arthur Conan Doyle",
-        "chapter": 2,
-        "text": "Holmes leaned back in his chair and closed his eyes, thinking carefully about the strange case that had just been presented.",
-        "metadata": {
-            "genre": "detective",
-            "year": 1892
-        }
-    },
-    {
-        "id": 25,
-        "title": "The Adventures of Sherlock Holmes",
-        "author": "Arthur Conan Doyle",
-        "chapter": 3,
-        "text": "We traveled quickly through the foggy streets of London, the carriage wheels echoing on the wet stones.",
-        "metadata": {
-            "genre": "detective",
-            "year": 1892
-        }
-    },
-    {
-        "id": 26,
-        "title": "The Adventures of Sherlock Holmes",
-        "author": "Arthur Conan Doyle",
-        "chapter": 3,
-        "text": "Holmes suddenly stopped and pointed at a small footprint in the mud beside the road.",
-        "metadata": {
-            "genre": "detective",
-            "year": 1892
-        }
-    },
-    {
-        "id": 27,
-        "title": "The Adventures of Sherlock Holmes",
-        "author": "Arthur Conan Doyle",
-        "chapter": 4,
-        "text": "The room was silent except for the ticking of a clock and the quiet scratching of Holmes's pen.",
-        "metadata": {
-            "genre": "detective",
-            "year": 1892
-        }
-    },
-    {
-        "id": 28,
-        "title": "The Adventures of Sherlock Holmes",
-        "author": "Arthur Conan Doyle",
-        "chapter": 4,
-        "text": "With a sudden movement Holmes rose from his chair and declared that the mystery had been solved.",
-        "metadata": {
-            "genre": "detective",
-            "year": 1892
-        }
-    },
-    {
-        "id": 29,
-        "title": "The Adventures of Sherlock Holmes",
-        "author": "Arthur Conan Doyle",
-        "chapter": 5,
-        "text": "Our investigation led us to a quiet house at the edge of the city, where the final piece of the puzzle awaited.",
-        "metadata": {
-            "genre": "detective",
-            "year": 1892
-        }
-    },
-    {
-        "id": 30,
-        "title": "The Adventures of Sherlock Holmes",
-        "author": "Arthur Conan Doyle",
-        "chapter": 5,
-        "text": "Holmes smiled slightly as he explained the chain of reasoning that had uncovered the truth.",
-        "metadata": {
-            "genre": "detective",
-            "year": 1892
-        }
-    }
+  {
+    "id": 1,
+    "title": "Hành Trình Về Phương Đông",
+    "author": "Baird T. Spalding",
+    "genre": "Tâm linh",
+    "summary": "Cuốn sách kể về chuyến hành trình của một nhóm nhà khoa học phương Tây đến Ấn Độ để nghiên cứu những hiện tượng tâm linh cổ xưa. Qua quá trình tiếp xúc với các bậc hiền triết phương Đông, họ dần thay đổi cách nhìn về khoa học, tâm linh và bản chất con người."
+  },
+  {
+    "id": 2,
+    "title": "Nhà Giả Kim",
+    "author": "Paulo Coelho",
+    "genre": "Tiểu thuyết",
+    "summary": "Câu chuyện về Santiago, một chàng chăn cừu trẻ tuổi quyết định rời quê hương để đi tìm kho báu trong giấc mơ. Trên hành trình, cậu học được những bài học về định mệnh cá nhân, sự kiên trì và cách lắng nghe trái tim mình."
+  },
+  {
+    "id": 3,
+    "title": "Đắc Nhân Tâm",
+    "author": "Dale Carnegie",
+    "genre": "Kỹ năng sống",
+    "summary": "Cuốn sách nổi tiếng về nghệ thuật giao tiếp và ứng xử với con người. Tác giả đưa ra nhiều nguyên tắc thực tế giúp xây dựng mối quan hệ tốt, tạo ảnh hưởng tích cực và thuyết phục người khác một cách chân thành."
+  },
+  {
+    "id": 4,
+    "title": "Tuổi Trẻ Đáng Giá Bao Nhiêu",
+    "author": "Rosie Nguyễn",
+    "genre": "Truyền cảm hứng",
+    "summary": "Tác phẩm chia sẻ những trải nghiệm của tác giả về học tập, làm việc và khám phá thế giới khi còn trẻ. Cuốn sách khuyến khích người đọc tận dụng thời gian tuổi trẻ để học hỏi, trải nghiệm và phát triển bản thân."
+  },
+  {
+    "id": 5,
+    "title": "Cà Phê Cùng Tony",
+    "author": "Tony Buổi Sáng",
+    "genre": "Kỹ năng sống",
+    "summary": "Tập hợp những câu chuyện ngắn mang tính hài hước và châm biếm về cách sống, học tập và làm việc của người trẻ. Qua đó tác giả gửi gắm nhiều bài học về thái độ sống tích cực và tinh thần cầu tiến."
+  },
+  {
+    "id": 6,
+    "title": "Tôi Thấy Hoa Vàng Trên Cỏ Xanh",
+    "author": "Nguyễn Nhật Ánh",
+    "genre": "Văn học Việt Nam",
+    "summary": "Câu chuyện về tuổi thơ ở một làng quê Việt Nam qua góc nhìn của hai anh em Thiều và Tường. Những kỷ niệm hồn nhiên, tình bạn và tình cảm gia đình được khắc họa nhẹ nhàng và đầy cảm xúc."
+  },
+  {
+    "id": 7,
+    "title": "Mắt Biếc",
+    "author": "Nguyễn Nhật Ánh",
+    "genre": "Tiểu thuyết",
+    "summary": "Tác phẩm kể về mối tình đơn phương của Ngạn dành cho cô bạn tuổi thơ Hà Lan. Câu chuyện mang nhiều cảm xúc về tình yêu, ký ức và những nuối tiếc trong cuộc đời."
+  },
+  {
+    "id": 8,
+    "title": "Dám Bị Ghét",
+    "author": "Ichiro Kishimi",
+    "genre": "Tâm lý học",
+    "summary": "Cuốn sách trình bày các tư tưởng của tâm lý học Adler dưới dạng cuộc đối thoại giữa một triết gia và một người trẻ. Nội dung khuyến khích con người sống tự do, không bị ràng buộc bởi sự đánh giá của người khác."
+  },
+  {
+    "id": 9,
+    "title": "7 Thói Quen Hiệu Quả",
+    "author": "Stephen R. Covey",
+    "genre": "Phát triển bản thân",
+    "summary": "Tác giả đưa ra bảy nguyên tắc giúp con người đạt được hiệu quả trong công việc và cuộc sống. Các thói quen tập trung vào trách nhiệm cá nhân, tư duy dài hạn và xây dựng mối quan hệ bền vững."
+  },
+  {
+    "id": 10,
+    "title": "Cha Giàu Cha Nghèo",
+    "author": "Robert Kiyosaki",
+    "genre": "Tài chính",
+    "summary": "Cuốn sách so sánh hai cách suy nghĩ về tiền bạc thông qua hình ảnh hai người cha. Tác giả nhấn mạnh tầm quan trọng của kiến thức tài chính, đầu tư và tư duy độc lập."
+  },
+  {
+    "id": 11,
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "genre": "Phát triển bản thân",
+    "summary": "Cuốn sách giải thích cách những thay đổi nhỏ trong thói quen hàng ngày có thể tạo ra kết quả lớn theo thời gian. Tác giả đưa ra phương pháp xây dựng thói quen tốt và loại bỏ thói quen xấu."
+  },
+  {
+    "id": 12,
+    "title": "Bắt Trẻ Đồng Xanh",
+    "author": "J. D. Salinger",
+    "genre": "Tiểu thuyết",
+    "summary": "Câu chuyện theo chân Holden Caulfield, một thiếu niên đang mất phương hướng trong cuộc sống. Qua những trải nghiệm của cậu, cuốn sách phản ánh sự cô đơn và khủng hoảng tuổi trưởng thành."
+  },
+  {
+    "id": 13,
+    "title": "Sherlock Holmes: Cuộc Phiêu Lưu",
+    "author": "Arthur Conan Doyle",
+    "genre": "Trinh thám",
+    "summary": "Tập hợp các vụ án nổi tiếng của thám tử Sherlock Holmes và bác sĩ Watson. Những câu chuyện hấp dẫn với nhiều tình tiết suy luận logic và bất ngờ."
+  },
+  {
+    "id": 14,
+    "title": "Harry Potter Và Hòn Đá Phù Thủy",
+    "author": "J. K. Rowling",
+    "genre": "Giả tưởng",
+    "summary": "Câu chuyện về cậu bé Harry Potter phát hiện mình là phù thủy và bắt đầu học tại trường Hogwarts. Tại đây cậu kết bạn, khám phá thế giới phép thuật và đối mặt với những bí ẩn nguy hiểm."
+  },
+  {
+    "id": 15,
+    "title": "Chúa Tể Những Chiếc Nhẫn",
+    "author": "J. R. R. Tolkien",
+    "genre": "Fantasy",
+    "summary": "Một nhóm anh hùng lên đường tiêu diệt chiếc nhẫn quyền lực để ngăn chặn thế lực hắc ám thống trị thế giới. Hành trình đầy thử thách về lòng dũng cảm, tình bạn và sự hy sinh."
+  },
+  {
+    "id": 16,
+    "title": "Đồi Gió Hú",
+    "author": "Emily Bronte",
+    "genre": "Văn học kinh điển",
+    "summary": "Câu chuyện tình yêu mãnh liệt nhưng đầy bi kịch giữa Heathcliff và Catherine. Tác phẩm khắc họa sự đam mê, thù hận và những hậu quả kéo dài qua nhiều thế hệ."
+  },
+  {
+    "id": 17,
+    "title": "Giết Con Chim Nhại",
+    "author": "Harper Lee",
+    "genre": "Văn học",
+    "summary": "Tác phẩm kể về tuổi thơ của Scout tại miền Nam nước Mỹ và vụ án mà cha cô, một luật sư, phải bảo vệ một người da đen bị buộc tội oan. Cuốn sách phản ánh vấn đề công lý và phân biệt chủng tộc."
+  },
+  {
+    "id": 18,
+    "title": "1984",
+    "author": "George Orwell",
+    "genre": "Dystopia",
+    "summary": "Một xã hội tương lai nơi chính quyền kiểm soát mọi thông tin và suy nghĩ của người dân. Nhân vật Winston cố gắng chống lại hệ thống kiểm soát này và tìm kiếm sự thật."
+  },
+  {
+    "id": 19,
+    "title": "Trại Súc Vật",
+    "author": "George Orwell",
+    "genre": "Chính trị",
+    "summary": "Câu chuyện ngụ ngôn về một trang trại nơi các con vật nổi dậy chống lại con người. Tuy nhiên quyền lực mới dần biến thành một chế độ áp bức khác."
+  },
+  {
+    "id": 20,
+    "title": "Sapiens: Lược Sử Loài Người",
+    "author": "Yuval Noah Harari",
+    "genre": "Lịch sử",
+    "summary": "Cuốn sách trình bày lịch sử phát triển của loài người từ thời tiền sử đến hiện đại. Tác giả phân tích những bước ngoặt lớn như nông nghiệp, tôn giáo và khoa học."
+  },
+  {
+    "id": 21,
+    "title": "Homo Deus",
+    "author": "Yuval Noah Harari",
+    "genre": "Khoa học xã hội",
+    "summary": "Tác giả bàn về tương lai của nhân loại khi công nghệ và trí tuệ nhân tạo phát triển mạnh. Cuốn sách đặt ra nhiều câu hỏi về đạo đức, quyền lực và sự tiến hóa của con người."
+  },
+  {
+    "id": 22,
+    "title": "Lược Sử Thời Gian",
+    "author": "Stephen Hawking",
+    "genre": "Khoa học",
+    "summary": "Cuốn sách giới thiệu các khái niệm lớn trong vũ trụ học như lỗ đen, thời gian và nguồn gốc vũ trụ. Nội dung được trình bày theo cách dễ hiểu cho độc giả phổ thông."
+  },
+  {
+    "id": 23,
+    "title": "Deep Work",
+    "author": "Cal Newport",
+    "genre": "Năng suất",
+    "summary": "Tác giả giải thích tầm quan trọng của khả năng tập trung sâu trong thời đại bị phân tán bởi công nghệ. Cuốn sách đưa ra nhiều chiến lược giúp làm việc hiệu quả hơn."
+  },
+  {
+    "id": 24,
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "genre": "Lập trình",
+    "summary": "Cuốn sách hướng dẫn cách viết mã nguồn rõ ràng, dễ đọc và dễ bảo trì. Tác giả chia sẻ nhiều nguyên tắc và ví dụ thực tế dành cho lập trình viên."
+  },
+  {
+    "id": 25,
+    "title": "The Pragmatic Programmer",
+    "author": "Andrew Hunt",
+    "genre": "Lập trình",
+    "summary": "Tác phẩm cung cấp nhiều lời khuyên thực tế giúp lập trình viên phát triển kỹ năng và tư duy chuyên nghiệp. Nội dung tập trung vào cách giải quyết vấn đề và viết phần mềm chất lượng."
+  },
+  {
+    "id": 26,
+    "title": "Dune",
+    "author": "Frank Herbert",
+    "genre": "Khoa học viễn tưởng",
+    "summary": "Câu chuyện diễn ra trên hành tinh sa mạc Arrakis, nơi nguồn tài nguyên quý giá của vũ trụ được khai thác. Nhân vật chính Paul Atreides bị cuốn vào cuộc chiến quyền lực giữa các gia tộc."
+  },
+  {
+    "id": 27,
+    "title": "The Hobbit",
+    "author": "J. R. R. Tolkien",
+    "genre": "Fantasy",
+    "summary": "Bilbo Baggins, một người Hobbit bình thường, bất ngờ tham gia vào chuyến phiêu lưu cùng nhóm người lùn để giành lại kho báu từ con rồng Smaug. Hành trình đầy nguy hiểm nhưng cũng mang lại sự trưởng thành."
+  },
+  {
+    "id": 28,
+    "title": "Cuộc Đời Của Pi",
+    "author": "Yann Martel",
+    "genre": "Phiêu lưu",
+    "summary": "Câu chuyện về cậu bé Pi sống sót sau vụ đắm tàu và trôi dạt trên biển cùng một con hổ Bengal. Cuốn sách kết hợp giữa phiêu lưu, triết học và niềm tin tôn giáo."
+  },
+  {
+    "id": 29,
+    "title": "Kẻ Trộm Sách",
+    "author": "Markus Zusak",
+    "genre": "Lịch sử",
+    "summary": "Lấy bối cảnh Đức quốc xã, câu chuyện theo chân cô bé Liesel yêu thích việc đọc sách. Những cuốn sách trở thành nguồn an ủi và hy vọng giữa thời chiến tranh khốc liệt."
+  },
+  {
+    "id": 30,
+    "title": "Suối Nguồn",
+    "author": "Ayn Rand",
+    "genre": "Triết học",
+    "summary": "Tác phẩm kể về kiến trúc sư Howard Roark, người luôn trung thành với lý tưởng sáng tạo cá nhân. Cuốn sách đề cao tinh thần độc lập và sự kiên định với giá trị của bản thân."
+  }
 ]

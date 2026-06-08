@@ -1,7 +1,8 @@
 embedding_model:
   provider: huggingface
-  model_name: all-MiniLM-L6-v2
+  name: all-MiniLM-L6-v2
   dimension: 384
+  device: cpu
 
 vector_store:
   type: qdrant
