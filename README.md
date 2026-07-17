@@ -101,21 +101,3 @@ Dự án này xây dựng một hệ thống RAG (Retrieval-Augmented Generation
    ```bash
    python scripts/test_retrieval_with_lmm.py
    ```
-
-## Hạn chế hiện tại
-
-- Chưa có giao diện người dùng, chỉ chạy bằng script
-- Phụ thuộc nhiều vào dữ liệu payload Qdrant: cần có `title`, `author`, `summary`
-- `CrossEncoder` có thể chạy chậm trong môi trường sản xuất, đặc biệt khi rerank nhiều candidate
-- Prompt hiện tại chỉ nhận `title` và `summary` làm context nếu không điều chỉnh, nên LLM có thể bỏ qua `author`
-- Nếu Qdrant collection chưa được load đầy đủ hoặc cấu hình sai, pipeline sẽ không trả kết quả hợp lệ
-- Xử lý đầu ra LLM bằng regex/`yaml.safe_load()` chưa đủ chắc chắn khi LLM sinh định dạng khác
-- `underthesea` chỉ phù hợp với tiếng Việt; các truy vấn khác có thể bị phân tích sai
-
-## Gợi ý cải tiến
-
-- Bổ sung script kiểm tra và load dữ liệu sách vào Qdrant
-- Mở rộng `context` gửi tới LLM để bao gồm `author` rõ ràng
-- Thêm logging, retry và kiểm tra lỗi cho Qdrant + LLM
-- Triển khai API nhỏ hoặc UI web để tương tác dễ dàng
-- Sử dụng model reranker cached/local để tránh tải lại model mỗi lần
